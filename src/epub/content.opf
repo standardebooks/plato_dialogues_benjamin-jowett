@@ -31,111 +31,111 @@
 		<dc:title id="title">Dialogues</dc:title>
 		<meta property="file-as" refines="#title">Dialogues</meta>
 		<dc:subject id="subject-1">Classical Literature</dc:subject>
-		<dc:subject id="subject-2">Philosophy, Ancient</dc:subject>
-		<dc:subject id="subject-3">Ethics--Early works to 1800</dc:subject>
-		<dc:subject id="subject-4">Knowledge, Theory of--Early works to 1800</dc:subject>
-		<dc:subject id="subject-5">Temperance (Virtue)</dc:subject>
-		<dc:subject id="subject-6">Language and languages--Philosophy</dc:subject>
-		<dc:subject id="subject-7">Justice--Early works to 1800</dc:subject>
-		<dc:subject id="subject-8">Dialogues, Greek--Translations into English</dc:subject>
-		<dc:subject id="subject-9">Wealth--Moral and ethical aspects</dc:subject>
-		<dc:subject id="subject-10">Virtue</dc:subject>
-		<dc:subject id="subject-11">Logic--Early works to 1800</dc:subject>
-		<dc:subject id="subject-12">Sophists (Greek philosophy)</dc:subject>
-		<dc:subject id="subject-13">Piety</dc:subject>
-		<dc:subject id="subject-14">Political science--Early works to 1800</dc:subject>
-		<dc:subject id="subject-15">Poetics--History--To 1500</dc:subject>
-		<dc:subject id="subject-16">Aesthetics, Ancient</dc:subject>
-		<dc:subject id="subject-17">Courage</dc:subject>
-		<dc:subject id="subject-18">State, The--Early works to 1800</dc:subject>
-		<dc:subject id="subject-19">Friendship--Early works to 1800</dc:subject>
-		<dc:subject id="subject-20">Rhetoric, Ancient</dc:subject>
-		<dc:subject id="subject-21">Rhetoric--Philosophy</dc:subject>
-		<dc:subject id="subject-22">Virtue--Early works to 1800</dc:subject>
-		<dc:subject id="subject-23">Dialectic</dc:subject>
-		<dc:subject id="subject-24">Reasoning</dc:subject>
-		<dc:subject id="subject-25">Ontology--Early works to 1800</dc:subject>
-		<dc:subject id="subject-26">Immortality (Philosophy)</dc:subject>
-		<dc:subject id="subject-27">Rhetoric--Early works to 1800</dc:subject>
-		<dc:subject id="subject-28">Love--Early works to 1800</dc:subject>
-		<dc:subject id="subject-29">Soul--Early works to 1800</dc:subject>
-		<dc:subject id="subject-30">Pleasure</dc:subject>
-		<dc:subject id="subject-31">Utopias--Early works to 1800</dc:subject>
-		<dc:subject id="subject-32">Logic, Ancient</dc:subject>
-		<dc:subject id="subject-33">Ontology</dc:subject>
-		<dc:subject id="subject-34">Methodology</dc:subject>
-		<dc:subject id="subject-35">Meaning (Philosophy)</dc:subject>
-		<dc:subject id="subject-36">Cosmology--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85026706</meta>
+		<dc:subject id="subject-2">Philosophy, Ancient</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85100861</meta>
+		<dc:subject id="subject-3">Ethics--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008103325</meta>
+		<dc:subject id="subject-4">Knowledge, Theory of--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008106319</meta>
+		<dc:subject id="subject-5">Temperance (Virtue)</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85133707</meta>
+		<dc:subject id="subject-6">Language and languages--Philosophy</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85074574</meta>
+		<dc:subject id="subject-7">Justice--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008122631</meta>
+		<dc:subject id="subject-8">Dialogues, Greek--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2009123318</meta>
+		<dc:subject id="subject-9">Wealth--Moral and ethical aspects</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh85145832</meta>
+		<dc:subject id="subject-10">Virtue</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh85143808</meta>
+		<dc:subject id="subject-11">Logic--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2008107110</meta>
+		<dc:subject id="subject-12">Sophists (Greek philosophy)</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">sh85125278</meta>
+		<dc:subject id="subject-13">Piety</dc:subject>
 		<meta property="authority" refines="#subject-13">LCSH</meta>
 		<meta property="term" refines="#subject-13">sh85102064</meta>
+		<dc:subject id="subject-14">Political science--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-14">LCSH</meta>
 		<meta property="term" refines="#subject-14">sh85104443</meta>
+		<dc:subject id="subject-15">Poetics--History--To 1500</dc:subject>
 		<meta property="authority" refines="#subject-15">LCSH</meta>
 		<meta property="term" refines="#subject-15">sh2008109416</meta>
+		<dc:subject id="subject-16">Aesthetics, Ancient</dc:subject>
 		<meta property="authority" refines="#subject-16">LCSH</meta>
 		<meta property="term" refines="#subject-16">sh85001445</meta>
+		<dc:subject id="subject-17">Courage</dc:subject>
 		<meta property="authority" refines="#subject-17">LCSH</meta>
 		<meta property="term" refines="#subject-17">sh85033527</meta>
+		<dc:subject id="subject-18">State, The--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-18">LCSH</meta>
 		<meta property="term" refines="#subject-18">sh2008112231</meta>
+		<dc:subject id="subject-19">Friendship--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-19">LCSH</meta>
 		<meta property="term" refines="#subject-19">sh2008104168</meta>
+		<dc:subject id="subject-20">Rhetoric, Ancient</dc:subject>
 		<meta property="authority" refines="#subject-20">LCSH</meta>
 		<meta property="term" refines="#subject-20">sh85113634</meta>
+		<dc:subject id="subject-21">Rhetoric--Philosophy</dc:subject>
 		<meta property="authority" refines="#subject-21">LCSH</meta>
 		<meta property="term" refines="#subject-21">sh85113631</meta>
+		<dc:subject id="subject-22">Virtue--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-22">LCSH</meta>
 		<meta property="term" refines="#subject-22">sh2010117959</meta>
+		<dc:subject id="subject-23">Dialectic</dc:subject>
 		<meta property="authority" refines="#subject-23">LCSH</meta>
 		<meta property="term" refines="#subject-23">sh85037521</meta>
+		<dc:subject id="subject-24">Reasoning</dc:subject>
 		<meta property="authority" refines="#subject-24">LCSH</meta>
 		<meta property="term" refines="#subject-24">sh85111790</meta>
+		<dc:subject id="subject-25">Ontology--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-25">LCSH</meta>
 		<meta property="term" refines="#subject-25">sh2010104408</meta>
+		<dc:subject id="subject-26">Immortality (Philosophy)</dc:subject>
 		<meta property="authority" refines="#subject-26">LCSH</meta>
 		<meta property="term" refines="#subject-26">sh85064533</meta>
+		<dc:subject id="subject-27">Rhetoric--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-27">LCSH</meta>
 		<meta property="term" refines="#subject-27">sh2008110802</meta>
+		<dc:subject id="subject-28">Love--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-28">LCSH</meta>
 		<meta property="term" refines="#subject-28">sh2008107123</meta>
+		<dc:subject id="subject-29">Soul--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-29">LCSH</meta>
 		<meta property="term" refines="#subject-29">sh2008112089</meta>
+		<dc:subject id="subject-30">Pleasure</dc:subject>
 		<meta property="authority" refines="#subject-30">LCSH</meta>
 		<meta property="term" refines="#subject-30">sh85103436</meta>
+		<dc:subject id="subject-31">Utopias--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-31">LCSH</meta>
 		<meta property="term" refines="#subject-31">sh2008113157</meta>
+		<dc:subject id="subject-32">Logic, Ancient</dc:subject>
 		<meta property="authority" refines="#subject-32">LCSH</meta>
 		<meta property="term" refines="#subject-32">sh85078107</meta>
+		<dc:subject id="subject-33">Ontology</dc:subject>
 		<meta property="authority" refines="#subject-33">LCSH</meta>
 		<meta property="term" refines="#subject-33">sh85094833</meta>
+		<dc:subject id="subject-34">Methodology</dc:subject>
 		<meta property="authority" refines="#subject-34">LCSH</meta>
 		<meta property="term" refines="#subject-34">sh85084414</meta>
+		<dc:subject id="subject-35">Meaning (Philosophy)</dc:subject>
 		<meta property="authority" refines="#subject-35">LCSH</meta>
 		<meta property="term" refines="#subject-35">sh85082692</meta>
+		<dc:subject id="subject-36">Cosmology--Early works to 1800</dc:subject>
 		<meta property="authority" refines="#subject-36">LCSH</meta>
 		<meta property="term" refines="#subject-36">sh2008101799</meta>
 		<meta property="schema:genre">Philosophy</meta>
